@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Redirecting...</title>
+  <script>
+    (function () {
+      var base = "https://gil-studio-26730a93.vercel.app";
+      var p = location.pathname.replace(/^\/gil-book-studio(\/|$)/, "/");
+      var targetPath = /^\/deck(\/|$)/.test(p) ? p : "/";
+      location.replace(base + targetPath + location.search + location.hash);
+    })();
+  </script>
+  <meta http-equiv="refresh" content="0; url=https://gil-studio-26730a93.vercel.app/deck/">
+</head>
+<body>
+  <p>Redirecting to <a id="r" href="https://gil-studio-26730a93.vercel.app/deck/">the app</a>...</p>
+  <script>
+    (function () {
+      var base = "https://gil-studio-26730a93.vercel.app";
+      var p = location.pathname.replace(/^\/gil-book-studio(\/|$)/, "/");
+      var targetPath = /^\/deck(\/|$)/.test(p) ? p : "/";
+      var a = document.getElementById("r");
+      if (a) a.href = base + targetPath + location.search + location.hash;
+    })();
+  </script>
+</body>
+</html>
